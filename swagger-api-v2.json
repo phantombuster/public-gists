@@ -1254,10 +1254,6 @@
                                                     "type": "string",
                                                     "nullable": true
                                                 },
-                                                "sessionCookie": {
-                                                    "type": "string",
-                                                    "nullable": true
-                                                },
                                                 "prospectionCountries": {
                                                     "type": "array",
                                                     "items": {
@@ -4959,6 +4955,9 @@
                     },
                     "400": {
                         "description": "A provided parameter is duplicated or the launch argument is too big."
+                    },
+                    "403": {
+                        "description": "In a Tealde workspace, the launch settings or the bonusArgument name another member's LinkedIn identity (`identityId` or `identities[].identityId`), which only that member, or a Phantom running a PhantomBuster script, may use.\n"
                     }
                 },
                 "requestBody": {
@@ -5181,6 +5180,9 @@
                     },
                     "400": {
                         "description": "A provided parameter is duplicated or the launch argument is too big, or agent not found."
+                    },
+                    "403": {
+                        "description": "In a Tealde workspace, the launch settings or the bonusArgument name another member's LinkedIn identity (`identityId` or `identities[].identityId`), which only that member, or a Phantom running a PhantomBuster script, may use.\n"
                     }
                 },
                 "requestBody": {
@@ -5298,6 +5300,9 @@
                     },
                     "400": {
                         "description": "A provided parameter is duplicated or the launch argument is too big."
+                    },
+                    "403": {
+                        "description": "In a Tealde workspace, the settings to save name another member's LinkedIn identity (`identityId` or `identities[].identityId`), which only that member, or a Phantom running a PhantomBuster script, may use.\n"
                     }
                 },
                 "requestBody": {
@@ -14960,7 +14965,7 @@
         },
         "/agents/save": {
             "post": {
-                "description": "Updates or creates a new agent. If an id is provided, the corresponding agent will be updated. Otherwise, a new agent will be created.\n",
+                "description": "Updates or creates a new agent. If an id is provided, the corresponding agent will be updated. Otherwise, a new agent will be created. In Tealde workspaces, a LinkedIn session cookie of one of the workspace's identities is saved in the argument as that identity's `identityId`, as are the arguments saved by the launch routes.\n",
                 "tags": [
                     "agents"
                 ],
@@ -15010,6 +15015,9 @@
                     },
                     "402": {
                         "description": "Maximum amount of agents reached. Please upgrade your plan to unlock more slots for your agents."
+                    },
+                    "403": {
+                        "description": "In a Tealde workspace, the settings to save name another member's LinkedIn identity (`identityId` or `identities[].identityId`), which only that member, or a Phantom running a PhantomBuster script, may use.\n"
                     },
                     "412": {
                         "description": "Script does not exist in the specified branch."
@@ -16420,7 +16428,7 @@
                                                     "type": "object",
                                                     "properties": {
                                                         "sourceCommandId": {
-                                                            "description": "The BaaS command that found this lead, recorded on the manual edition entry",
+                                                            "description": "The BaaS command that found this lead, recorded on the manual or agent edition entry",
                                                             "type": "string",
                                                             "maxLength": 64,
                                                             "nullable": true
@@ -16853,6 +16861,11 @@
                                                                                 "enum": [
                                                                                     "linkedin"
                                                                                 ]
+                                                                            },
+                                                                            "sourceCommandId": {
+                                                                                "description": "The BaaS command that found the lead, joins the baas command finished event",
+                                                                                "type": "string",
+                                                                                "maxLength": 64
                                                                             }
                                                                         }
                                                                     },
@@ -17371,6 +17384,11 @@
                                                                                 "enum": [
                                                                                     "linkedin"
                                                                                 ]
+                                                                            },
+                                                                            "sourceCommandId": {
+                                                                                "description": "The BaaS command that found the lead, joins the baas command finished event",
+                                                                                "type": "string",
+                                                                                "maxLength": 64
                                                                             }
                                                                         }
                                                                     },
@@ -18261,7 +18279,7 @@
                                         "type": "object",
                                         "properties": {
                                             "sourceCommandId": {
-                                                "description": "The BaaS command that found this lead, recorded on the manual edition entry",
+                                                "description": "The BaaS command that found this lead, recorded on the manual or agent edition entry",
                                                 "type": "string",
                                                 "maxLength": 64,
                                                 "nullable": true
@@ -18752,6 +18770,11 @@
                                                                                             "enum": [
                                                                                                 "linkedin"
                                                                                             ]
+                                                                                        },
+                                                                                        "sourceCommandId": {
+                                                                                            "description": "The BaaS command that found the lead, joins the baas command finished event",
+                                                                                            "type": "string",
+                                                                                            "maxLength": 64
                                                                                         }
                                                                                     }
                                                                                 },
@@ -19270,6 +19293,11 @@
                                                                                             "enum": [
                                                                                                 "linkedin"
                                                                                             ]
+                                                                                        },
+                                                                                        "sourceCommandId": {
+                                                                                            "description": "The BaaS command that found the lead, joins the baas command finished event",
+                                                                                            "type": "string",
+                                                                                            "maxLength": 64
                                                                                         }
                                                                                     }
                                                                                 },
@@ -20167,6 +20195,11 @@
                                                                                     "enum": [
                                                                                         "linkedin"
                                                                                     ]
+                                                                                },
+                                                                                "sourceCommandId": {
+                                                                                    "description": "The BaaS command that found the lead, joins the baas command finished event",
+                                                                                    "type": "string",
+                                                                                    "maxLength": 64
                                                                                 }
                                                                             }
                                                                         },
@@ -20685,6 +20718,11 @@
                                                                                     "enum": [
                                                                                         "linkedin"
                                                                                     ]
+                                                                                },
+                                                                                "sourceCommandId": {
+                                                                                    "description": "The BaaS command that found the lead, joins the baas command finished event",
+                                                                                    "type": "string",
+                                                                                    "maxLength": 64
                                                                                 }
                                                                             }
                                                                         },
@@ -22150,6 +22188,11 @@
                                                                                             "enum": [
                                                                                                 "linkedin"
                                                                                             ]
+                                                                                        },
+                                                                                        "sourceCommandId": {
+                                                                                            "description": "The BaaS command that found the lead, joins the baas command finished event",
+                                                                                            "type": "string",
+                                                                                            "maxLength": 64
                                                                                         }
                                                                                     }
                                                                                 },
@@ -22668,6 +22711,11 @@
                                                                                             "enum": [
                                                                                                 "linkedin"
                                                                                             ]
+                                                                                        },
+                                                                                        "sourceCommandId": {
+                                                                                            "description": "The BaaS command that found the lead, joins the baas command finished event",
+                                                                                            "type": "string",
+                                                                                            "maxLength": 64
                                                                                         }
                                                                                     }
                                                                                 },
@@ -23599,6 +23647,11 @@
                                                                                                     "enum": [
                                                                                                         "linkedin"
                                                                                                     ]
+                                                                                                },
+                                                                                                "sourceCommandId": {
+                                                                                                    "description": "The BaaS command that found the lead, joins the baas command finished event",
+                                                                                                    "type": "string",
+                                                                                                    "maxLength": 64
                                                                                                 }
                                                                                             }
                                                                                         },
@@ -24117,6 +24170,11 @@
                                                                                                     "enum": [
                                                                                                         "linkedin"
                                                                                                     ]
+                                                                                                },
+                                                                                                "sourceCommandId": {
+                                                                                                    "description": "The BaaS command that found the lead, joins the baas command finished event",
+                                                                                                    "type": "string",
+                                                                                                    "maxLength": 64
                                                                                                 }
                                                                                             }
                                                                                         },
@@ -25023,7 +25081,7 @@
         },
         "/identities/search": {
             "post": {
-                "description": "Search identities.",
+                "description": "Search identities. In Tealde workspaces, the session cookies of an identity come masked unless the caller is the member who owns it, or a Phantom running a PhantomBuster script. AI and MCP sessions always get them masked.\n",
                 "tags": [
                     "identities"
                 ],
@@ -25076,7 +25134,7 @@
         },
         "/identities/save": {
             "post": {
-                "description": "Save identity.",
+                "description": "Save identity. Its session cookies come masked by the same rules as /identities/search.\n",
                 "tags": [
                     "identities"
                 ],
@@ -25085,10 +25143,10 @@
                         "description": "Identity successfully saved or updated."
                     },
                     "403": {
-                        "description": "The caller may not set or change the identity's owner or its profile (Tealde workspaces), or save its Pulse settings."
+                        "description": "The caller may not set or change the identity's owner or its profile (Tealde workspaces), or save its Pulse settings or the sharing of its activity, which only the owner's own web session can save, and the sharing only in a Tealde workspace. In a Tealde workspace, an identity that has ever held a cookie or a browser runtime can't be given to another member.\n"
                     },
                     "409": {
-                        "description": "The identity changed while it was being saved, for example its owner. Retry the save."
+                        "description": "The identity changed while it was being saved, for example its owner, or it got a cookie or a browser runtime while an owner change was being saved (Tealde workspaces). Retry the save.\n"
                     },
                     "422": {
                         "description": "The userId is not a member of the workspace."
@@ -25169,6 +25227,20 @@
                                         },
                                         "required": [
                                             "enabled"
+                                        ],
+                                        "additionalProperties": false
+                                    },
+                                    "activitySharing": {
+                                        "description": "Owner's consent to share the identity's activity with the workspace, saved only by the identity owner's own web session",
+                                        "title": "IdentityActivitySharing",
+                                        "type": "object",
+                                        "properties": {
+                                            "isSharedWithWorkspace": {
+                                                "type": "boolean"
+                                            }
+                                        },
+                                        "required": [
+                                            "isSharedWithWorkspace"
                                         ],
                                         "additionalProperties": false
                                     }
