@@ -1412,6 +1412,17 @@
                                                             ],
                                                             "nullable": true
                                                         },
+                                                        "trigger": {
+                                                            "type": "string",
+                                                            "enum": [
+                                                                "email_validation",
+                                                                "google_signup",
+                                                                "restart",
+                                                                "company_correction"
+                                                            ],
+                                                            "nullable": true,
+                                                            "x-$comment": "What started the run, set by pb2-back when it starts it; absent on an employee's replay, which the analytics leave out."
+                                                        },
                                                         "userId": {
                                                             "type": "string",
                                                             "nullable": true,
