@@ -3028,6 +3028,16 @@
                                                 "email"
                                             ]
                                         },
+                                        "memberCount": {
+                                            "type": "integer",
+                                            "minimum": 0,
+                                            "nullable": true
+                                        },
+                                        "pendingInviteCount": {
+                                            "type": "integer",
+                                            "minimum": 0,
+                                            "nullable": true
+                                        },
                                         "identityTokens": {
                                             "type": "array",
                                             "items": {
