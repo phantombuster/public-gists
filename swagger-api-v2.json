@@ -1446,6 +1446,20 @@
                                                             "maximum": 4102444800000,
                                                             "nullable": true
                                                         },
+                                                        "companyAskedAt": {
+                                                            "type": "integer",
+                                                            "minimum": 1000000000000,
+                                                            "maximum": 4102444800000,
+                                                            "nullable": true,
+                                                            "x-$comment": "Set by pb2-back, without a status, when a signup leaves no company to research: the page asks for it, then the reset route starts the research."
+                                                        },
+                                                        "givenCompany": {
+                                                            "type": "string",
+                                                            "minLength": 1,
+                                                            "maxLength": 200,
+                                                            "nullable": true,
+                                                            "x-$comment": "The company the user last gave the page, to its question or as a correction, set by pb2-back when that reset starts the research; a later restart without a company researches it again."
+                                                        },
                                                         "steps": {
                                                             "type": "object",
                                                             "properties": {
@@ -25313,10 +25327,22 @@
                 ],
                 "responses": {
                     "200": {
-                        "description": "Identity successfully saved or updated."
+                        "description": "Identity successfully saved or updated. The reply only carries the identity's ids, activeCredentials is always empty."
+                    },
+                    "400": {
+                        "description": "No LinkedIn session cookie was sent, or the workspace can't connect more LinkedIn accounts."
+                    },
+                    "401": {
+                        "description": "Invalid, expired or already used token."
                     },
                     "403": {
                         "description": "Magic links aren't available in Tealde workspaces."
+                    },
+                    "404": {
+                        "description": "Workspace not found."
+                    },
+                    "409": {
+                        "description": "The identity changed while it was being saved. Try again."
                     },
                     "500": {
                         "description": "Unexpected error while saving the identity."
@@ -25328,16 +25354,8 @@
                             "schema": {
                                 "type": "object",
                                 "properties": {
-                                    "id": {
-                                        "description": "id of the identity to save",
-                                        "type": "string"
-                                    },
                                     "orgId": {
                                         "description": "org_id of the identity to save",
-                                        "type": "string"
-                                    },
-                                    "userId": {
-                                        "description": "Ignored: the magic link page cannot choose who owns the identity",
                                         "type": "string"
                                     },
                                     "type": {
@@ -25391,7 +25409,8 @@
                                             "type": "object",
                                             "properties": {
                                                 "sessionCookie": {
-                                                    "type": "string"
+                                                    "type": "string",
+                                                    "minLength": 1
                                                 },
                                                 "userAgent": {
                                                     "type": "string"
@@ -25408,7 +25427,8 @@
                                         "type": "object",
                                         "properties": {
                                             "sessionCookie": {
-                                                "type": "string"
+                                                "type": "string",
+                                                "minLength": 1
                                             },
                                             "userAgent": {
                                                 "type": "string"
