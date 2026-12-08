@@ -25159,7 +25159,8 @@
                                         "type": "string",
                                         "enum": [
                                             "linkedin",
-                                            "google"
+                                            "google",
+                                            "instagram"
                                         ]
                                     }
                                 },
@@ -25211,7 +25212,8 @@
                                         "type": "string",
                                         "enum": [
                                             "linkedin",
-                                            "google"
+                                            "google",
+                                            "instagram"
                                         ],
                                         "description": "type of the identity to save"
                                     },
