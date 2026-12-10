@@ -16286,6 +16286,10 @@
                                                             "type": "number",
                                                             "description": "lead linkedin followers count"
                                                         },
+                                                        "linkedinConnectionsCount": {
+                                                            "type": "number",
+                                                            "description": "lead linkedin connections count"
+                                                        },
                                                         "linkedinDescription": {
                                                             "type": "string",
                                                             "description": "lead linkedin description"
@@ -16707,6 +16711,10 @@
                                                         "linkedinFollowersCount": {
                                                             "type": "number",
                                                             "description": "lead linkedin followers count"
+                                                        },
+                                                        "linkedinConnectionsCount": {
+                                                            "type": "number",
+                                                            "description": "lead linkedin connections count"
                                                         },
                                                         "linkedinDescription": {
                                                             "type": "string",
@@ -17225,6 +17233,10 @@
                                                             "type": "number",
                                                             "description": "lead linkedin followers count"
                                                         },
+                                                        "linkedinConnectionsCount": {
+                                                            "type": "number",
+                                                            "description": "lead linkedin connections count"
+                                                        },
                                                         "linkedinDescription": {
                                                             "type": "string",
                                                             "description": "lead linkedin description"
@@ -17737,6 +17749,10 @@
                                                                     "type": "number",
                                                                     "description": "lead linkedin followers count"
                                                                 },
+                                                                "linkedinConnectionsCount": {
+                                                                    "type": "number",
+                                                                    "description": "lead linkedin connections count"
+                                                                },
                                                                 "linkedinDescription": {
                                                                     "type": "string",
                                                                     "description": "lead linkedin description"
@@ -18136,6 +18152,10 @@
                                             "linkedinFollowersCount": {
                                                 "type": "number",
                                                 "description": "lead linkedin followers count"
+                                            },
+                                            "linkedinConnectionsCount": {
+                                                "type": "number",
+                                                "description": "lead linkedin connections count"
                                             },
                                             "linkedinDescription": {
                                                 "type": "string",
@@ -18616,6 +18636,10 @@
                                                                     "linkedinFollowersCount": {
                                                                         "type": "number",
                                                                         "description": "lead linkedin followers count"
+                                                                    },
+                                                                    "linkedinConnectionsCount": {
+                                                                        "type": "number",
+                                                                        "description": "lead linkedin connections count"
                                                                     },
                                                                     "linkedinDescription": {
                                                                         "type": "string",
@@ -19134,6 +19158,10 @@
                                                                         "type": "number",
                                                                         "description": "lead linkedin followers count"
                                                                     },
+                                                                    "linkedinConnectionsCount": {
+                                                                        "type": "number",
+                                                                        "description": "lead linkedin connections count"
+                                                                    },
                                                                     "linkedinDescription": {
                                                                         "type": "string",
                                                                         "description": "lead linkedin description"
@@ -19646,6 +19674,10 @@
                                                                                 "type": "number",
                                                                                 "description": "lead linkedin followers count"
                                                                             },
+                                                                            "linkedinConnectionsCount": {
+                                                                                "type": "number",
+                                                                                "description": "lead linkedin connections count"
+                                                                            },
                                                                             "linkedinDescription": {
                                                                                 "type": "string",
                                                                                 "description": "lead linkedin description"
@@ -20041,6 +20073,10 @@
                                                             "linkedinFollowersCount": {
                                                                 "type": "number",
                                                                 "description": "lead linkedin followers count"
+                                                            },
+                                                            "linkedinConnectionsCount": {
+                                                                "type": "number",
+                                                                "description": "lead linkedin connections count"
                                                             },
                                                             "linkedinDescription": {
                                                                 "type": "string",
@@ -20559,6 +20595,10 @@
                                                                 "type": "number",
                                                                 "description": "lead linkedin followers count"
                                                             },
+                                                            "linkedinConnectionsCount": {
+                                                                "type": "number",
+                                                                "description": "lead linkedin connections count"
+                                                            },
                                                             "linkedinDescription": {
                                                                 "type": "string",
                                                                 "description": "lead linkedin description"
@@ -21070,6 +21110,10 @@
                                                                     "linkedinFollowersCount": {
                                                                         "type": "number",
                                                                         "description": "lead linkedin followers count"
+                                                                    },
+                                                                    "linkedinConnectionsCount": {
+                                                                        "type": "number",
+                                                                        "description": "lead linkedin connections count"
                                                                     },
                                                                     "linkedinDescription": {
                                                                         "type": "string",
@@ -22035,6 +22079,10 @@
                                                                         "type": "number",
                                                                         "description": "lead linkedin followers count"
                                                                     },
+                                                                    "linkedinConnectionsCount": {
+                                                                        "type": "number",
+                                                                        "description": "lead linkedin connections count"
+                                                                    },
                                                                     "linkedinDescription": {
                                                                         "type": "string",
                                                                         "description": "lead linkedin description"
@@ -22552,6 +22600,10 @@
                                                                         "type": "number",
                                                                         "description": "lead linkedin followers count"
                                                                     },
+                                                                    "linkedinConnectionsCount": {
+                                                                        "type": "number",
+                                                                        "description": "lead linkedin connections count"
+                                                                    },
                                                                     "linkedinDescription": {
                                                                         "type": "string",
                                                                         "description": "lead linkedin description"
@@ -23064,6 +23116,10 @@
                                                                                 "type": "number",
                                                                                 "description": "lead linkedin followers count"
                                                                             },
+                                                                            "linkedinConnectionsCount": {
+                                                                                "type": "number",
+                                                                                "description": "lead linkedin connections count"
+                                                                            },
                                                                             "linkedinDescription": {
                                                                                 "type": "string",
                                                                                 "description": "lead linkedin description"
@@ -23493,6 +23549,10 @@
                                                                             "linkedinFollowersCount": {
                                                                                 "type": "number",
                                                                                 "description": "lead linkedin followers count"
+                                                                            },
+                                                                            "linkedinConnectionsCount": {
+                                                                                "type": "number",
+                                                                                "description": "lead linkedin connections count"
                                                                             },
                                                                             "linkedinDescription": {
                                                                                 "type": "string",
@@ -24011,6 +24071,10 @@
                                                                                 "type": "number",
                                                                                 "description": "lead linkedin followers count"
                                                                             },
+                                                                            "linkedinConnectionsCount": {
+                                                                                "type": "number",
+                                                                                "description": "lead linkedin connections count"
+                                                                            },
                                                                             "linkedinDescription": {
                                                                                 "type": "string",
                                                                                 "description": "lead linkedin description"
@@ -24522,6 +24586,10 @@
                                                                                     "linkedinFollowersCount": {
                                                                                         "type": "number",
                                                                                         "description": "lead linkedin followers count"
+                                                                                    },
+                                                                                    "linkedinConnectionsCount": {
+                                                                                        "type": "number",
+                                                                                        "description": "lead linkedin connections count"
                                                                                     },
                                                                                     "linkedinDescription": {
                                                                                         "type": "string",
