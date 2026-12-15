@@ -395,6 +395,10 @@
                                                         "hasUntestedCard": {
                                                             "type": "boolean"
                                                         },
+                                                        "lastFailedCardCheckAt": {
+                                                            "type": "number",
+                                                            "nullable": true
+                                                        },
                                                         "planShouldCancelAt": {
                                                             "type": "number",
                                                             "nullable": true
@@ -450,7 +454,8 @@
                                                         "planStartedAt",
                                                         "timezone",
                                                         "nbRunningContainer",
-                                                        "hasUntestedCard"
+                                                        "hasUntestedCard",
+                                                        "lastFailedCardCheckAt"
                                                     ]
                                                 },
                                                 "orgs": {
@@ -16290,6 +16295,54 @@
                                                             "type": "number",
                                                             "description": "lead linkedin connections count"
                                                         },
+                                                        "instagramProfileUrl": {
+                                                            "type": "string",
+                                                            "description": "lead instagram profile url"
+                                                        },
+                                                        "instagramId": {
+                                                            "type": "string",
+                                                            "description": "lead instagram numeric id"
+                                                        },
+                                                        "instagramFullName": {
+                                                            "type": "string",
+                                                            "description": "lead instagram full name"
+                                                        },
+                                                        "instagramBio": {
+                                                            "type": "string",
+                                                            "description": "lead instagram bio"
+                                                        },
+                                                        "instagramProfileImageUrl": {
+                                                            "type": "string",
+                                                            "description": "lead instagram profile picture image url"
+                                                        },
+                                                        "instagramFollowersCount": {
+                                                            "type": "number",
+                                                            "description": "lead instagram followers count"
+                                                        },
+                                                        "instagramFollowingCount": {
+                                                            "type": "number",
+                                                            "description": "lead instagram following count"
+                                                        },
+                                                        "instagramPostsCount": {
+                                                            "type": "number",
+                                                            "description": "lead instagram posts count"
+                                                        },
+                                                        "instagramIsPrivate": {
+                                                            "type": "boolean",
+                                                            "description": "lead instagram account is private"
+                                                        },
+                                                        "instagramIsVerified": {
+                                                            "type": "boolean",
+                                                            "description": "lead instagram account is verified"
+                                                        },
+                                                        "instagramIsBusinessAccount": {
+                                                            "type": "boolean",
+                                                            "description": "lead instagram account is a business account"
+                                                        },
+                                                        "instagramCategory": {
+                                                            "type": "string",
+                                                            "description": "lead instagram account category"
+                                                        },
                                                         "linkedinDescription": {
                                                             "type": "string",
                                                             "description": "lead linkedin description"
@@ -16579,6 +16632,9 @@
                                                         "twitterProfileHandle": {
                                                             "type": "string"
                                                         },
+                                                        "instagramHandle": {
+                                                            "type": "string"
+                                                        },
                                                         "linkedinPreviousCompanySlug": {
                                                             "type": "string"
                                                         },
@@ -16712,6 +16768,54 @@
                                                         "linkedinConnectionsCount": {
                                                             "type": "number",
                                                             "description": "lead linkedin connections count"
+                                                        },
+                                                        "instagramProfileUrl": {
+                                                            "type": "string",
+                                                            "description": "lead instagram profile url"
+                                                        },
+                                                        "instagramId": {
+                                                            "type": "string",
+                                                            "description": "lead instagram numeric id"
+                                                        },
+                                                        "instagramFullName": {
+                                                            "type": "string",
+                                                            "description": "lead instagram full name"
+                                                        },
+                                                        "instagramBio": {
+                                                            "type": "string",
+                                                            "description": "lead instagram bio"
+                                                        },
+                                                        "instagramProfileImageUrl": {
+                                                            "type": "string",
+                                                            "description": "lead instagram profile picture image url"
+                                                        },
+                                                        "instagramFollowersCount": {
+                                                            "type": "number",
+                                                            "description": "lead instagram followers count"
+                                                        },
+                                                        "instagramFollowingCount": {
+                                                            "type": "number",
+                                                            "description": "lead instagram following count"
+                                                        },
+                                                        "instagramPostsCount": {
+                                                            "type": "number",
+                                                            "description": "lead instagram posts count"
+                                                        },
+                                                        "instagramIsPrivate": {
+                                                            "type": "boolean",
+                                                            "description": "lead instagram account is private"
+                                                        },
+                                                        "instagramIsVerified": {
+                                                            "type": "boolean",
+                                                            "description": "lead instagram account is verified"
+                                                        },
+                                                        "instagramIsBusinessAccount": {
+                                                            "type": "boolean",
+                                                            "description": "lead instagram account is a business account"
+                                                        },
+                                                        "instagramCategory": {
+                                                            "type": "string",
+                                                            "description": "lead instagram account category"
                                                         },
                                                         "linkedinDescription": {
                                                             "type": "string",
@@ -17097,6 +17201,9 @@
                                                         "twitterProfileHandle": {
                                                             "type": "string"
                                                         },
+                                                        "instagramHandle": {
+                                                            "type": "string"
+                                                        },
                                                         "linkedinPreviousCompanySlug": {
                                                             "type": "string"
                                                         },
@@ -17230,6 +17337,54 @@
                                                         "linkedinConnectionsCount": {
                                                             "type": "number",
                                                             "description": "lead linkedin connections count"
+                                                        },
+                                                        "instagramProfileUrl": {
+                                                            "type": "string",
+                                                            "description": "lead instagram profile url"
+                                                        },
+                                                        "instagramId": {
+                                                            "type": "string",
+                                                            "description": "lead instagram numeric id"
+                                                        },
+                                                        "instagramFullName": {
+                                                            "type": "string",
+                                                            "description": "lead instagram full name"
+                                                        },
+                                                        "instagramBio": {
+                                                            "type": "string",
+                                                            "description": "lead instagram bio"
+                                                        },
+                                                        "instagramProfileImageUrl": {
+                                                            "type": "string",
+                                                            "description": "lead instagram profile picture image url"
+                                                        },
+                                                        "instagramFollowersCount": {
+                                                            "type": "number",
+                                                            "description": "lead instagram followers count"
+                                                        },
+                                                        "instagramFollowingCount": {
+                                                            "type": "number",
+                                                            "description": "lead instagram following count"
+                                                        },
+                                                        "instagramPostsCount": {
+                                                            "type": "number",
+                                                            "description": "lead instagram posts count"
+                                                        },
+                                                        "instagramIsPrivate": {
+                                                            "type": "boolean",
+                                                            "description": "lead instagram account is private"
+                                                        },
+                                                        "instagramIsVerified": {
+                                                            "type": "boolean",
+                                                            "description": "lead instagram account is verified"
+                                                        },
+                                                        "instagramIsBusinessAccount": {
+                                                            "type": "boolean",
+                                                            "description": "lead instagram account is a business account"
+                                                        },
+                                                        "instagramCategory": {
+                                                            "type": "string",
+                                                            "description": "lead instagram account category"
                                                         },
                                                         "linkedinDescription": {
                                                             "type": "string",
@@ -17610,6 +17765,9 @@
                                                                 "twitterProfileHandle": {
                                                                     "type": "string"
                                                                 },
+                                                                "instagramHandle": {
+                                                                    "type": "string"
+                                                                },
                                                                 "linkedinPreviousCompanySlug": {
                                                                     "type": "string"
                                                                 },
@@ -17743,6 +17901,54 @@
                                                                 "linkedinConnectionsCount": {
                                                                     "type": "number",
                                                                     "description": "lead linkedin connections count"
+                                                                },
+                                                                "instagramProfileUrl": {
+                                                                    "type": "string",
+                                                                    "description": "lead instagram profile url"
+                                                                },
+                                                                "instagramId": {
+                                                                    "type": "string",
+                                                                    "description": "lead instagram numeric id"
+                                                                },
+                                                                "instagramFullName": {
+                                                                    "type": "string",
+                                                                    "description": "lead instagram full name"
+                                                                },
+                                                                "instagramBio": {
+                                                                    "type": "string",
+                                                                    "description": "lead instagram bio"
+                                                                },
+                                                                "instagramProfileImageUrl": {
+                                                                    "type": "string",
+                                                                    "description": "lead instagram profile picture image url"
+                                                                },
+                                                                "instagramFollowersCount": {
+                                                                    "type": "number",
+                                                                    "description": "lead instagram followers count"
+                                                                },
+                                                                "instagramFollowingCount": {
+                                                                    "type": "number",
+                                                                    "description": "lead instagram following count"
+                                                                },
+                                                                "instagramPostsCount": {
+                                                                    "type": "number",
+                                                                    "description": "lead instagram posts count"
+                                                                },
+                                                                "instagramIsPrivate": {
+                                                                    "type": "boolean",
+                                                                    "description": "lead instagram account is private"
+                                                                },
+                                                                "instagramIsVerified": {
+                                                                    "type": "boolean",
+                                                                    "description": "lead instagram account is verified"
+                                                                },
+                                                                "instagramIsBusinessAccount": {
+                                                                    "type": "boolean",
+                                                                    "description": "lead instagram account is a business account"
+                                                                },
+                                                                "instagramCategory": {
+                                                                    "type": "string",
+                                                                    "description": "lead instagram account category"
                                                                 },
                                                                 "linkedinDescription": {
                                                                     "type": "string",
@@ -18148,6 +18354,54 @@
                                                 "type": "number",
                                                 "description": "lead linkedin connections count"
                                             },
+                                            "instagramProfileUrl": {
+                                                "type": "string",
+                                                "description": "lead instagram profile url"
+                                            },
+                                            "instagramId": {
+                                                "type": "string",
+                                                "description": "lead instagram numeric id"
+                                            },
+                                            "instagramFullName": {
+                                                "type": "string",
+                                                "description": "lead instagram full name"
+                                            },
+                                            "instagramBio": {
+                                                "type": "string",
+                                                "description": "lead instagram bio"
+                                            },
+                                            "instagramProfileImageUrl": {
+                                                "type": "string",
+                                                "description": "lead instagram profile picture image url"
+                                            },
+                                            "instagramFollowersCount": {
+                                                "type": "number",
+                                                "description": "lead instagram followers count"
+                                            },
+                                            "instagramFollowingCount": {
+                                                "type": "number",
+                                                "description": "lead instagram following count"
+                                            },
+                                            "instagramPostsCount": {
+                                                "type": "number",
+                                                "description": "lead instagram posts count"
+                                            },
+                                            "instagramIsPrivate": {
+                                                "type": "boolean",
+                                                "description": "lead instagram account is private"
+                                            },
+                                            "instagramIsVerified": {
+                                                "type": "boolean",
+                                                "description": "lead instagram account is verified"
+                                            },
+                                            "instagramIsBusinessAccount": {
+                                                "type": "boolean",
+                                                "description": "lead instagram account is a business account"
+                                            },
+                                            "instagramCategory": {
+                                                "type": "string",
+                                                "description": "lead instagram account category"
+                                            },
                                             "linkedinDescription": {
                                                 "type": "string",
                                                 "description": "lead linkedin description"
@@ -18495,6 +18749,9 @@
                                                                     "twitterProfileHandle": {
                                                                         "type": "string"
                                                                     },
+                                                                    "instagramHandle": {
+                                                                        "type": "string"
+                                                                    },
                                                                     "linkedinPreviousCompanySlug": {
                                                                         "type": "string"
                                                                     },
@@ -18628,6 +18885,54 @@
                                                                     "linkedinConnectionsCount": {
                                                                         "type": "number",
                                                                         "description": "lead linkedin connections count"
+                                                                    },
+                                                                    "instagramProfileUrl": {
+                                                                        "type": "string",
+                                                                        "description": "lead instagram profile url"
+                                                                    },
+                                                                    "instagramId": {
+                                                                        "type": "string",
+                                                                        "description": "lead instagram numeric id"
+                                                                    },
+                                                                    "instagramFullName": {
+                                                                        "type": "string",
+                                                                        "description": "lead instagram full name"
+                                                                    },
+                                                                    "instagramBio": {
+                                                                        "type": "string",
+                                                                        "description": "lead instagram bio"
+                                                                    },
+                                                                    "instagramProfileImageUrl": {
+                                                                        "type": "string",
+                                                                        "description": "lead instagram profile picture image url"
+                                                                    },
+                                                                    "instagramFollowersCount": {
+                                                                        "type": "number",
+                                                                        "description": "lead instagram followers count"
+                                                                    },
+                                                                    "instagramFollowingCount": {
+                                                                        "type": "number",
+                                                                        "description": "lead instagram following count"
+                                                                    },
+                                                                    "instagramPostsCount": {
+                                                                        "type": "number",
+                                                                        "description": "lead instagram posts count"
+                                                                    },
+                                                                    "instagramIsPrivate": {
+                                                                        "type": "boolean",
+                                                                        "description": "lead instagram account is private"
+                                                                    },
+                                                                    "instagramIsVerified": {
+                                                                        "type": "boolean",
+                                                                        "description": "lead instagram account is verified"
+                                                                    },
+                                                                    "instagramIsBusinessAccount": {
+                                                                        "type": "boolean",
+                                                                        "description": "lead instagram account is a business account"
+                                                                    },
+                                                                    "instagramCategory": {
+                                                                        "type": "string",
+                                                                        "description": "lead instagram account category"
                                                                     },
                                                                     "linkedinDescription": {
                                                                         "type": "string",
@@ -19013,6 +19318,9 @@
                                                                     "twitterProfileHandle": {
                                                                         "type": "string"
                                                                     },
+                                                                    "instagramHandle": {
+                                                                        "type": "string"
+                                                                    },
                                                                     "linkedinPreviousCompanySlug": {
                                                                         "type": "string"
                                                                     },
@@ -19146,6 +19454,54 @@
                                                                     "linkedinConnectionsCount": {
                                                                         "type": "number",
                                                                         "description": "lead linkedin connections count"
+                                                                    },
+                                                                    "instagramProfileUrl": {
+                                                                        "type": "string",
+                                                                        "description": "lead instagram profile url"
+                                                                    },
+                                                                    "instagramId": {
+                                                                        "type": "string",
+                                                                        "description": "lead instagram numeric id"
+                                                                    },
+                                                                    "instagramFullName": {
+                                                                        "type": "string",
+                                                                        "description": "lead instagram full name"
+                                                                    },
+                                                                    "instagramBio": {
+                                                                        "type": "string",
+                                                                        "description": "lead instagram bio"
+                                                                    },
+                                                                    "instagramProfileImageUrl": {
+                                                                        "type": "string",
+                                                                        "description": "lead instagram profile picture image url"
+                                                                    },
+                                                                    "instagramFollowersCount": {
+                                                                        "type": "number",
+                                                                        "description": "lead instagram followers count"
+                                                                    },
+                                                                    "instagramFollowingCount": {
+                                                                        "type": "number",
+                                                                        "description": "lead instagram following count"
+                                                                    },
+                                                                    "instagramPostsCount": {
+                                                                        "type": "number",
+                                                                        "description": "lead instagram posts count"
+                                                                    },
+                                                                    "instagramIsPrivate": {
+                                                                        "type": "boolean",
+                                                                        "description": "lead instagram account is private"
+                                                                    },
+                                                                    "instagramIsVerified": {
+                                                                        "type": "boolean",
+                                                                        "description": "lead instagram account is verified"
+                                                                    },
+                                                                    "instagramIsBusinessAccount": {
+                                                                        "type": "boolean",
+                                                                        "description": "lead instagram account is a business account"
+                                                                    },
+                                                                    "instagramCategory": {
+                                                                        "type": "string",
+                                                                        "description": "lead instagram account category"
                                                                     },
                                                                     "linkedinDescription": {
                                                                         "type": "string",
@@ -19526,6 +19882,9 @@
                                                                             "twitterProfileHandle": {
                                                                                 "type": "string"
                                                                             },
+                                                                            "instagramHandle": {
+                                                                                "type": "string"
+                                                                            },
                                                                             "linkedinPreviousCompanySlug": {
                                                                                 "type": "string"
                                                                             },
@@ -19659,6 +20018,54 @@
                                                                             "linkedinConnectionsCount": {
                                                                                 "type": "number",
                                                                                 "description": "lead linkedin connections count"
+                                                                            },
+                                                                            "instagramProfileUrl": {
+                                                                                "type": "string",
+                                                                                "description": "lead instagram profile url"
+                                                                            },
+                                                                            "instagramId": {
+                                                                                "type": "string",
+                                                                                "description": "lead instagram numeric id"
+                                                                            },
+                                                                            "instagramFullName": {
+                                                                                "type": "string",
+                                                                                "description": "lead instagram full name"
+                                                                            },
+                                                                            "instagramBio": {
+                                                                                "type": "string",
+                                                                                "description": "lead instagram bio"
+                                                                            },
+                                                                            "instagramProfileImageUrl": {
+                                                                                "type": "string",
+                                                                                "description": "lead instagram profile picture image url"
+                                                                            },
+                                                                            "instagramFollowersCount": {
+                                                                                "type": "number",
+                                                                                "description": "lead instagram followers count"
+                                                                            },
+                                                                            "instagramFollowingCount": {
+                                                                                "type": "number",
+                                                                                "description": "lead instagram following count"
+                                                                            },
+                                                                            "instagramPostsCount": {
+                                                                                "type": "number",
+                                                                                "description": "lead instagram posts count"
+                                                                            },
+                                                                            "instagramIsPrivate": {
+                                                                                "type": "boolean",
+                                                                                "description": "lead instagram account is private"
+                                                                            },
+                                                                            "instagramIsVerified": {
+                                                                                "type": "boolean",
+                                                                                "description": "lead instagram account is verified"
+                                                                            },
+                                                                            "instagramIsBusinessAccount": {
+                                                                                "type": "boolean",
+                                                                                "description": "lead instagram account is a business account"
+                                                                            },
+                                                                            "instagramCategory": {
+                                                                                "type": "string",
+                                                                                "description": "lead instagram account category"
                                                                             },
                                                                             "linkedinDescription": {
                                                                                 "type": "string",
@@ -19923,6 +20330,9 @@
                                                             "twitterProfileHandle": {
                                                                 "type": "string"
                                                             },
+                                                            "instagramHandle": {
+                                                                "type": "string"
+                                                            },
                                                             "linkedinPreviousCompanySlug": {
                                                                 "type": "string"
                                                             },
@@ -20056,6 +20466,54 @@
                                                             "linkedinConnectionsCount": {
                                                                 "type": "number",
                                                                 "description": "lead linkedin connections count"
+                                                            },
+                                                            "instagramProfileUrl": {
+                                                                "type": "string",
+                                                                "description": "lead instagram profile url"
+                                                            },
+                                                            "instagramId": {
+                                                                "type": "string",
+                                                                "description": "lead instagram numeric id"
+                                                            },
+                                                            "instagramFullName": {
+                                                                "type": "string",
+                                                                "description": "lead instagram full name"
+                                                            },
+                                                            "instagramBio": {
+                                                                "type": "string",
+                                                                "description": "lead instagram bio"
+                                                            },
+                                                            "instagramProfileImageUrl": {
+                                                                "type": "string",
+                                                                "description": "lead instagram profile picture image url"
+                                                            },
+                                                            "instagramFollowersCount": {
+                                                                "type": "number",
+                                                                "description": "lead instagram followers count"
+                                                            },
+                                                            "instagramFollowingCount": {
+                                                                "type": "number",
+                                                                "description": "lead instagram following count"
+                                                            },
+                                                            "instagramPostsCount": {
+                                                                "type": "number",
+                                                                "description": "lead instagram posts count"
+                                                            },
+                                                            "instagramIsPrivate": {
+                                                                "type": "boolean",
+                                                                "description": "lead instagram account is private"
+                                                            },
+                                                            "instagramIsVerified": {
+                                                                "type": "boolean",
+                                                                "description": "lead instagram account is verified"
+                                                            },
+                                                            "instagramIsBusinessAccount": {
+                                                                "type": "boolean",
+                                                                "description": "lead instagram account is a business account"
+                                                            },
+                                                            "instagramCategory": {
+                                                                "type": "string",
+                                                                "description": "lead instagram account category"
                                                             },
                                                             "linkedinDescription": {
                                                                 "type": "string",
@@ -20441,6 +20899,9 @@
                                                             "twitterProfileHandle": {
                                                                 "type": "string"
                                                             },
+                                                            "instagramHandle": {
+                                                                "type": "string"
+                                                            },
                                                             "linkedinPreviousCompanySlug": {
                                                                 "type": "string"
                                                             },
@@ -20574,6 +21035,54 @@
                                                             "linkedinConnectionsCount": {
                                                                 "type": "number",
                                                                 "description": "lead linkedin connections count"
+                                                            },
+                                                            "instagramProfileUrl": {
+                                                                "type": "string",
+                                                                "description": "lead instagram profile url"
+                                                            },
+                                                            "instagramId": {
+                                                                "type": "string",
+                                                                "description": "lead instagram numeric id"
+                                                            },
+                                                            "instagramFullName": {
+                                                                "type": "string",
+                                                                "description": "lead instagram full name"
+                                                            },
+                                                            "instagramBio": {
+                                                                "type": "string",
+                                                                "description": "lead instagram bio"
+                                                            },
+                                                            "instagramProfileImageUrl": {
+                                                                "type": "string",
+                                                                "description": "lead instagram profile picture image url"
+                                                            },
+                                                            "instagramFollowersCount": {
+                                                                "type": "number",
+                                                                "description": "lead instagram followers count"
+                                                            },
+                                                            "instagramFollowingCount": {
+                                                                "type": "number",
+                                                                "description": "lead instagram following count"
+                                                            },
+                                                            "instagramPostsCount": {
+                                                                "type": "number",
+                                                                "description": "lead instagram posts count"
+                                                            },
+                                                            "instagramIsPrivate": {
+                                                                "type": "boolean",
+                                                                "description": "lead instagram account is private"
+                                                            },
+                                                            "instagramIsVerified": {
+                                                                "type": "boolean",
+                                                                "description": "lead instagram account is verified"
+                                                            },
+                                                            "instagramIsBusinessAccount": {
+                                                                "type": "boolean",
+                                                                "description": "lead instagram account is a business account"
+                                                            },
+                                                            "instagramCategory": {
+                                                                "type": "string",
+                                                                "description": "lead instagram account category"
                                                             },
                                                             "linkedinDescription": {
                                                                 "type": "string",
@@ -20954,6 +21463,9 @@
                                                                     "twitterProfileHandle": {
                                                                         "type": "string"
                                                                     },
+                                                                    "instagramHandle": {
+                                                                        "type": "string"
+                                                                    },
                                                                     "linkedinPreviousCompanySlug": {
                                                                         "type": "string"
                                                                     },
@@ -21087,6 +21599,54 @@
                                                                     "linkedinConnectionsCount": {
                                                                         "type": "number",
                                                                         "description": "lead linkedin connections count"
+                                                                    },
+                                                                    "instagramProfileUrl": {
+                                                                        "type": "string",
+                                                                        "description": "lead instagram profile url"
+                                                                    },
+                                                                    "instagramId": {
+                                                                        "type": "string",
+                                                                        "description": "lead instagram numeric id"
+                                                                    },
+                                                                    "instagramFullName": {
+                                                                        "type": "string",
+                                                                        "description": "lead instagram full name"
+                                                                    },
+                                                                    "instagramBio": {
+                                                                        "type": "string",
+                                                                        "description": "lead instagram bio"
+                                                                    },
+                                                                    "instagramProfileImageUrl": {
+                                                                        "type": "string",
+                                                                        "description": "lead instagram profile picture image url"
+                                                                    },
+                                                                    "instagramFollowersCount": {
+                                                                        "type": "number",
+                                                                        "description": "lead instagram followers count"
+                                                                    },
+                                                                    "instagramFollowingCount": {
+                                                                        "type": "number",
+                                                                        "description": "lead instagram following count"
+                                                                    },
+                                                                    "instagramPostsCount": {
+                                                                        "type": "number",
+                                                                        "description": "lead instagram posts count"
+                                                                    },
+                                                                    "instagramIsPrivate": {
+                                                                        "type": "boolean",
+                                                                        "description": "lead instagram account is private"
+                                                                    },
+                                                                    "instagramIsVerified": {
+                                                                        "type": "boolean",
+                                                                        "description": "lead instagram account is verified"
+                                                                    },
+                                                                    "instagramIsBusinessAccount": {
+                                                                        "type": "boolean",
+                                                                        "description": "lead instagram account is a business account"
+                                                                    },
+                                                                    "instagramCategory": {
+                                                                        "type": "string",
+                                                                        "description": "lead instagram account category"
                                                                     },
                                                                     "linkedinDescription": {
                                                                         "type": "string",
@@ -21919,6 +22479,9 @@
                                                                     "twitterProfileHandle": {
                                                                         "type": "string"
                                                                     },
+                                                                    "instagramHandle": {
+                                                                        "type": "string"
+                                                                    },
                                                                     "linkedinPreviousCompanySlug": {
                                                                         "type": "string"
                                                                     },
@@ -22052,6 +22615,54 @@
                                                                     "linkedinConnectionsCount": {
                                                                         "type": "number",
                                                                         "description": "lead linkedin connections count"
+                                                                    },
+                                                                    "instagramProfileUrl": {
+                                                                        "type": "string",
+                                                                        "description": "lead instagram profile url"
+                                                                    },
+                                                                    "instagramId": {
+                                                                        "type": "string",
+                                                                        "description": "lead instagram numeric id"
+                                                                    },
+                                                                    "instagramFullName": {
+                                                                        "type": "string",
+                                                                        "description": "lead instagram full name"
+                                                                    },
+                                                                    "instagramBio": {
+                                                                        "type": "string",
+                                                                        "description": "lead instagram bio"
+                                                                    },
+                                                                    "instagramProfileImageUrl": {
+                                                                        "type": "string",
+                                                                        "description": "lead instagram profile picture image url"
+                                                                    },
+                                                                    "instagramFollowersCount": {
+                                                                        "type": "number",
+                                                                        "description": "lead instagram followers count"
+                                                                    },
+                                                                    "instagramFollowingCount": {
+                                                                        "type": "number",
+                                                                        "description": "lead instagram following count"
+                                                                    },
+                                                                    "instagramPostsCount": {
+                                                                        "type": "number",
+                                                                        "description": "lead instagram posts count"
+                                                                    },
+                                                                    "instagramIsPrivate": {
+                                                                        "type": "boolean",
+                                                                        "description": "lead instagram account is private"
+                                                                    },
+                                                                    "instagramIsVerified": {
+                                                                        "type": "boolean",
+                                                                        "description": "lead instagram account is verified"
+                                                                    },
+                                                                    "instagramIsBusinessAccount": {
+                                                                        "type": "boolean",
+                                                                        "description": "lead instagram account is a business account"
+                                                                    },
+                                                                    "instagramCategory": {
+                                                                        "type": "string",
+                                                                        "description": "lead instagram account category"
                                                                     },
                                                                     "linkedinDescription": {
                                                                         "type": "string",
@@ -22437,6 +23048,9 @@
                                                                     "twitterProfileHandle": {
                                                                         "type": "string"
                                                                     },
+                                                                    "instagramHandle": {
+                                                                        "type": "string"
+                                                                    },
                                                                     "linkedinPreviousCompanySlug": {
                                                                         "type": "string"
                                                                     },
@@ -22570,6 +23184,54 @@
                                                                     "linkedinConnectionsCount": {
                                                                         "type": "number",
                                                                         "description": "lead linkedin connections count"
+                                                                    },
+                                                                    "instagramProfileUrl": {
+                                                                        "type": "string",
+                                                                        "description": "lead instagram profile url"
+                                                                    },
+                                                                    "instagramId": {
+                                                                        "type": "string",
+                                                                        "description": "lead instagram numeric id"
+                                                                    },
+                                                                    "instagramFullName": {
+                                                                        "type": "string",
+                                                                        "description": "lead instagram full name"
+                                                                    },
+                                                                    "instagramBio": {
+                                                                        "type": "string",
+                                                                        "description": "lead instagram bio"
+                                                                    },
+                                                                    "instagramProfileImageUrl": {
+                                                                        "type": "string",
+                                                                        "description": "lead instagram profile picture image url"
+                                                                    },
+                                                                    "instagramFollowersCount": {
+                                                                        "type": "number",
+                                                                        "description": "lead instagram followers count"
+                                                                    },
+                                                                    "instagramFollowingCount": {
+                                                                        "type": "number",
+                                                                        "description": "lead instagram following count"
+                                                                    },
+                                                                    "instagramPostsCount": {
+                                                                        "type": "number",
+                                                                        "description": "lead instagram posts count"
+                                                                    },
+                                                                    "instagramIsPrivate": {
+                                                                        "type": "boolean",
+                                                                        "description": "lead instagram account is private"
+                                                                    },
+                                                                    "instagramIsVerified": {
+                                                                        "type": "boolean",
+                                                                        "description": "lead instagram account is verified"
+                                                                    },
+                                                                    "instagramIsBusinessAccount": {
+                                                                        "type": "boolean",
+                                                                        "description": "lead instagram account is a business account"
+                                                                    },
+                                                                    "instagramCategory": {
+                                                                        "type": "string",
+                                                                        "description": "lead instagram account category"
                                                                     },
                                                                     "linkedinDescription": {
                                                                         "type": "string",
@@ -22950,6 +23612,9 @@
                                                                             "twitterProfileHandle": {
                                                                                 "type": "string"
                                                                             },
+                                                                            "instagramHandle": {
+                                                                                "type": "string"
+                                                                            },
                                                                             "linkedinPreviousCompanySlug": {
                                                                                 "type": "string"
                                                                             },
@@ -23083,6 +23748,54 @@
                                                                             "linkedinConnectionsCount": {
                                                                                 "type": "number",
                                                                                 "description": "lead linkedin connections count"
+                                                                            },
+                                                                            "instagramProfileUrl": {
+                                                                                "type": "string",
+                                                                                "description": "lead instagram profile url"
+                                                                            },
+                                                                            "instagramId": {
+                                                                                "type": "string",
+                                                                                "description": "lead instagram numeric id"
+                                                                            },
+                                                                            "instagramFullName": {
+                                                                                "type": "string",
+                                                                                "description": "lead instagram full name"
+                                                                            },
+                                                                            "instagramBio": {
+                                                                                "type": "string",
+                                                                                "description": "lead instagram bio"
+                                                                            },
+                                                                            "instagramProfileImageUrl": {
+                                                                                "type": "string",
+                                                                                "description": "lead instagram profile picture image url"
+                                                                            },
+                                                                            "instagramFollowersCount": {
+                                                                                "type": "number",
+                                                                                "description": "lead instagram followers count"
+                                                                            },
+                                                                            "instagramFollowingCount": {
+                                                                                "type": "number",
+                                                                                "description": "lead instagram following count"
+                                                                            },
+                                                                            "instagramPostsCount": {
+                                                                                "type": "number",
+                                                                                "description": "lead instagram posts count"
+                                                                            },
+                                                                            "instagramIsPrivate": {
+                                                                                "type": "boolean",
+                                                                                "description": "lead instagram account is private"
+                                                                            },
+                                                                            "instagramIsVerified": {
+                                                                                "type": "boolean",
+                                                                                "description": "lead instagram account is verified"
+                                                                            },
+                                                                            "instagramIsBusinessAccount": {
+                                                                                "type": "boolean",
+                                                                                "description": "lead instagram account is a business account"
+                                                                            },
+                                                                            "instagramCategory": {
+                                                                                "type": "string",
+                                                                                "description": "lead instagram account category"
                                                                             },
                                                                             "linkedinDescription": {
                                                                                 "type": "string",
@@ -23381,6 +24094,9 @@
                                                                             "twitterProfileHandle": {
                                                                                 "type": "string"
                                                                             },
+                                                                            "instagramHandle": {
+                                                                                "type": "string"
+                                                                            },
                                                                             "linkedinPreviousCompanySlug": {
                                                                                 "type": "string"
                                                                             },
@@ -23514,6 +24230,54 @@
                                                                             "linkedinConnectionsCount": {
                                                                                 "type": "number",
                                                                                 "description": "lead linkedin connections count"
+                                                                            },
+                                                                            "instagramProfileUrl": {
+                                                                                "type": "string",
+                                                                                "description": "lead instagram profile url"
+                                                                            },
+                                                                            "instagramId": {
+                                                                                "type": "string",
+                                                                                "description": "lead instagram numeric id"
+                                                                            },
+                                                                            "instagramFullName": {
+                                                                                "type": "string",
+                                                                                "description": "lead instagram full name"
+                                                                            },
+                                                                            "instagramBio": {
+                                                                                "type": "string",
+                                                                                "description": "lead instagram bio"
+                                                                            },
+                                                                            "instagramProfileImageUrl": {
+                                                                                "type": "string",
+                                                                                "description": "lead instagram profile picture image url"
+                                                                            },
+                                                                            "instagramFollowersCount": {
+                                                                                "type": "number",
+                                                                                "description": "lead instagram followers count"
+                                                                            },
+                                                                            "instagramFollowingCount": {
+                                                                                "type": "number",
+                                                                                "description": "lead instagram following count"
+                                                                            },
+                                                                            "instagramPostsCount": {
+                                                                                "type": "number",
+                                                                                "description": "lead instagram posts count"
+                                                                            },
+                                                                            "instagramIsPrivate": {
+                                                                                "type": "boolean",
+                                                                                "description": "lead instagram account is private"
+                                                                            },
+                                                                            "instagramIsVerified": {
+                                                                                "type": "boolean",
+                                                                                "description": "lead instagram account is verified"
+                                                                            },
+                                                                            "instagramIsBusinessAccount": {
+                                                                                "type": "boolean",
+                                                                                "description": "lead instagram account is a business account"
+                                                                            },
+                                                                            "instagramCategory": {
+                                                                                "type": "string",
+                                                                                "description": "lead instagram account category"
                                                                             },
                                                                             "linkedinDescription": {
                                                                                 "type": "string",
@@ -23899,6 +24663,9 @@
                                                                             "twitterProfileHandle": {
                                                                                 "type": "string"
                                                                             },
+                                                                            "instagramHandle": {
+                                                                                "type": "string"
+                                                                            },
                                                                             "linkedinPreviousCompanySlug": {
                                                                                 "type": "string"
                                                                             },
@@ -24032,6 +24799,54 @@
                                                                             "linkedinConnectionsCount": {
                                                                                 "type": "number",
                                                                                 "description": "lead linkedin connections count"
+                                                                            },
+                                                                            "instagramProfileUrl": {
+                                                                                "type": "string",
+                                                                                "description": "lead instagram profile url"
+                                                                            },
+                                                                            "instagramId": {
+                                                                                "type": "string",
+                                                                                "description": "lead instagram numeric id"
+                                                                            },
+                                                                            "instagramFullName": {
+                                                                                "type": "string",
+                                                                                "description": "lead instagram full name"
+                                                                            },
+                                                                            "instagramBio": {
+                                                                                "type": "string",
+                                                                                "description": "lead instagram bio"
+                                                                            },
+                                                                            "instagramProfileImageUrl": {
+                                                                                "type": "string",
+                                                                                "description": "lead instagram profile picture image url"
+                                                                            },
+                                                                            "instagramFollowersCount": {
+                                                                                "type": "number",
+                                                                                "description": "lead instagram followers count"
+                                                                            },
+                                                                            "instagramFollowingCount": {
+                                                                                "type": "number",
+                                                                                "description": "lead instagram following count"
+                                                                            },
+                                                                            "instagramPostsCount": {
+                                                                                "type": "number",
+                                                                                "description": "lead instagram posts count"
+                                                                            },
+                                                                            "instagramIsPrivate": {
+                                                                                "type": "boolean",
+                                                                                "description": "lead instagram account is private"
+                                                                            },
+                                                                            "instagramIsVerified": {
+                                                                                "type": "boolean",
+                                                                                "description": "lead instagram account is verified"
+                                                                            },
+                                                                            "instagramIsBusinessAccount": {
+                                                                                "type": "boolean",
+                                                                                "description": "lead instagram account is a business account"
+                                                                            },
+                                                                            "instagramCategory": {
+                                                                                "type": "string",
+                                                                                "description": "lead instagram account category"
                                                                             },
                                                                             "linkedinDescription": {
                                                                                 "type": "string",
@@ -24412,6 +25227,9 @@
                                                                                     "twitterProfileHandle": {
                                                                                         "type": "string"
                                                                                     },
+                                                                                    "instagramHandle": {
+                                                                                        "type": "string"
+                                                                                    },
                                                                                     "linkedinPreviousCompanySlug": {
                                                                                         "type": "string"
                                                                                     },
@@ -24545,6 +25363,54 @@
                                                                                     "linkedinConnectionsCount": {
                                                                                         "type": "number",
                                                                                         "description": "lead linkedin connections count"
+                                                                                    },
+                                                                                    "instagramProfileUrl": {
+                                                                                        "type": "string",
+                                                                                        "description": "lead instagram profile url"
+                                                                                    },
+                                                                                    "instagramId": {
+                                                                                        "type": "string",
+                                                                                        "description": "lead instagram numeric id"
+                                                                                    },
+                                                                                    "instagramFullName": {
+                                                                                        "type": "string",
+                                                                                        "description": "lead instagram full name"
+                                                                                    },
+                                                                                    "instagramBio": {
+                                                                                        "type": "string",
+                                                                                        "description": "lead instagram bio"
+                                                                                    },
+                                                                                    "instagramProfileImageUrl": {
+                                                                                        "type": "string",
+                                                                                        "description": "lead instagram profile picture image url"
+                                                                                    },
+                                                                                    "instagramFollowersCount": {
+                                                                                        "type": "number",
+                                                                                        "description": "lead instagram followers count"
+                                                                                    },
+                                                                                    "instagramFollowingCount": {
+                                                                                        "type": "number",
+                                                                                        "description": "lead instagram following count"
+                                                                                    },
+                                                                                    "instagramPostsCount": {
+                                                                                        "type": "number",
+                                                                                        "description": "lead instagram posts count"
+                                                                                    },
+                                                                                    "instagramIsPrivate": {
+                                                                                        "type": "boolean",
+                                                                                        "description": "lead instagram account is private"
+                                                                                    },
+                                                                                    "instagramIsVerified": {
+                                                                                        "type": "boolean",
+                                                                                        "description": "lead instagram account is verified"
+                                                                                    },
+                                                                                    "instagramIsBusinessAccount": {
+                                                                                        "type": "boolean",
+                                                                                        "description": "lead instagram account is a business account"
+                                                                                    },
+                                                                                    "instagramCategory": {
+                                                                                        "type": "string",
+                                                                                        "description": "lead instagram account category"
                                                                                     },
                                                                                     "linkedinDescription": {
                                                                                         "type": "string",
