@@ -1465,6 +1465,13 @@
                                                             "nullable": true,
                                                             "x-$comment": "The company the user last gave the page, to its question or as a correction, set by pb2-back when that reset starts the research; a later restart without a company researches it again."
                                                         },
+                                                        "companyCorrections": {
+                                                            "type": "integer",
+                                                            "minimum": 1,
+                                                            "maximum": 1000,
+                                                            "nullable": true,
+                                                            "x-$comment": "How many times a customer's reset corrected the company of this onboarding, set by pb2-back; reset-onboarding refuses a correction past its cap, and an employee's reset starts again from none."
+                                                        },
                                                         "steps": {
                                                             "type": "object",
                                                             "properties": {
