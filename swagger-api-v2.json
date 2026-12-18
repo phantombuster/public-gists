@@ -1425,6 +1425,7 @@
                                                             "enum": [
                                                                 "email_validation",
                                                                 "google_signup",
+                                                                "workspace_creation",
                                                                 "restart",
                                                                 "company_correction"
                                                             ],
